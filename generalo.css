@@ -1,0 +1,24 @@
+
+body{background-image: url(/IMG/salon\ .png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style:normal;
+text-align:center;
+font-size: larger;
+}
+a{
+    color: #ffd7d7;
+}
+  .contenido {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: rgba(17, 38, 71, 0.6);  
+  color: white;
+  border-radius: 10px;
+  text-align: center;
+}
